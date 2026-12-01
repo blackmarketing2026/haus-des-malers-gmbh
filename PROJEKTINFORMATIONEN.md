@@ -11,7 +11,7 @@ Stand der Übernahme: 1. Dezember 2026. Quelle: https://hausdesmalers.de/
 - Kontaktformular: absichtlich deaktiviert, keine Übermittlung.
 - WhatsApp-Link verwendet die veröffentlichte Mobilnummer 0163 229 32 45. Ob diese Nummer WhatsApp nutzt, muss bestätigt werden.
 - Die rechtlichen Links zeigen auf die bestehenden Originalseiten. Die nachfolgenden Texte sind eine Bestandsaufnahme und keine Prüfung für das neue Hosting.
-- Prüfen: Das Impressum nennt Ömer Yildiz, die Datenschutzerklärung dagegen Daria Karczewska als verantwortliche Person. Der Originaltext nennt All-Inkl als Hoster; dies muss vor Veröffentlichung für die tatsächliche Umgebung überprüft werden.
+- Prüfen: Der Originaltext nennt All-Inkl als Hoster; dies muss vor Veröffentlichung für die tatsächliche Umgebung überprüft werden. Die Angaben zum Verantwortlichen wurden direkt von der aktuellen Website übernommen.
 
 ## Original: Impressum
 
