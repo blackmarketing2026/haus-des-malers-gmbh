@@ -10,6 +10,7 @@ Originalquelle: https://hausdesmalers.de/ (Abruf 1. Dezember 2026).
 - Vorlage: rote Kontaktleiste, weißer Navigationskopf, schwarzes und rotes Logo, große kontrastreiche Überschriften, rote Aktionsflächen.
 - Typografie: klare serifenlose Schrift; kräftige Überschriften, gut lesbare Fließtexte.
 - Originalbildmaterial: `assets/haus*.webp` und `assets/referenz-*.jpg`.
+- Originalportrait von Geschäftsführer Ömer Yildiz: `assets/oemer-yildiz.jpeg`, aus dem Impressum der bestehenden Website (https://hausdesmalers.de/wp-content/uploads/2026/09/cheff-681x1024.jpeg).
 
 ## Neues Konzept
 
