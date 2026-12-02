@@ -28,7 +28,11 @@ function render(){
 }
 function summary(){return `Guten Tag, ich möchte ein kostenloses Angebot anfragen.\nObjekt: ${state.object}\nArbeiten: ${state.jobs.join(', ')}\nFläche: ${state.area} m²\nZustand: ${state.condition}\nZeitraum: ${state.timing||'Noch offen'}`;}
 root.addEventListener('click', e=>{
-  const btn=e.target.closest('button'); if(!btn)return;
+  const btn=e.target.closest('button');
+  // The submit button belongs to the form, not the wizard navigation.
+  if(!btn || btn.type==='submit')return;
+  if(!btn.dataset.choice && !['offer-next','offer-back','offer-reset'].some(name=>btn.classList.contains(name)))return;
+  if(root.querySelector('.offer-lead button[type=submit]')?.disabled)return;
   if(btn.dataset.choice){const v=btn.dataset.choice;if(step===0)state.object=v;else if(step===1)state.jobs=state.jobs.includes(v)?state.jobs.filter(x=>x!==v):[...state.jobs,v];else if(step===3)state.condition=v;render();return;}
   if(step===2){state.area=root.querySelector('#area').value;state.timing=root.querySelector('#timing').value;}
   if(btn.classList.contains('offer-next')){const valid=[!!state.object,state.jobs.length>0,Number(state.area)>0&&Number(state.area)<=100000,!!state.condition][step];if(!valid){root.querySelector('.offer-error').textContent='Bitte vervollständigen Sie Ihre Auswahl.';return;}step++;}
