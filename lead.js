@@ -10,4 +10,4 @@ async function submitLead(form, project='') {
   } catch {status.textContent='Der Versand ist momentan nicht möglich. Bitte kontaktieren Sie uns telefonisch oder per WhatsApp.';}
   finally {button.disabled=false;}
 }
-document.querySelector('.contact .form').addEventListener('submit',e=>{e.preventDefault();submitLead(e.target);});
+document.querySelectorAll('.contact .form').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();let project='';if(form.dataset.project==='putz'){const d=new FormData(form);project=['Putzarbeiten: '+d.get('work'),'Objekt: '+d.get('object'),'Fläche: '+(d.get('area')?d.get('area')+' m²':'Nicht angegeben'),'Ort: '+(d.get('place')||'Nicht angegeben')].join('\n');}submitLead(form,project);}));
