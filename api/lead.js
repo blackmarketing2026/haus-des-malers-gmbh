@@ -20,8 +20,8 @@ module.exports = async function handler(req, res) {
     const whatsappPhone = dial.replace(/^\+/,'');
     const emailSubject = project ? 'Ihr kostenloses Angebot – Haus des Malers' : 'Ihre Anfrage – Haus des Malers';
     const button = (label, href, color) => '<a href="'+escape(href)+'" style="display:inline-block;background:'+color+';color:#ffffff;text-decoration:none;font-weight:bold;font-size:15px;line-height:20px;padding:13px 20px;border-radius:6px;margin:4px 5px 4px 0">'+label+'</a>';
-    const phoneButton = validPhone ? button('Jetzt anrufen','tel:'+dial,'#e50008') : '';
-    const whatsappButton = validPhone && dial.startsWith('+') ? button('WhatsApp schreiben','https://wa.me/'+whatsappPhone+'?text='+encodeURIComponent('Guten Tag '+name+', vielen Dank für Ihre Anfrage bei Haus des Malers.'),'#187b50') : '';
+    const phoneButton = validPhone ? button('Anrufen','tel:'+dial,'#e50008') : '';
+    const whatsappButton = validPhone && dial.startsWith('+') ? button('WhatsApp öffnen','https://wa.me/'+whatsappPhone+'?text='+encodeURIComponent('Guten Tag '+name+', vielen Dank für Ihre Anfrage bei Haus des Malers.'),'#187b50') : '';
     const emailButton = button('E-Mail schreiben','mailto:'+encodeURIComponent(email)+'?subject='+encodeURIComponent(emailSubject),'#242424');
     const row = (label,value) => '<tr><td style="padding:11px 0;border-bottom:1px solid #eeeeee;color:#666666;font-size:13px;width:110px;vertical-align:top">'+label+'</td><td style="padding:11px 0;border-bottom:1px solid #eeeeee;color:#222222;font-size:15px;font-weight:bold;overflow-wrap:anywhere">'+value+'</td></tr>';
     const title = project ? 'Neue Angebotsanfrage' : 'Neue Kontaktanfrage';
