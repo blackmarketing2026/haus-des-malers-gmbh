@@ -5,8 +5,8 @@ Stand der Übernahme: 1. Dezember 2026. Quelle: https://hausdesmalers.de/
 ## Gestaltung und Dateien
 
 - Vorlage: rote Kontaktleiste, weißer Kopf mit Logo, kontrastreiche dunkle Flächen, rote Schaltflächen, große Überschriften.
-- Original-Logo: `assets/logo.webp`, Quelle https://hausdesmalers.de/wp-content/uploads/2025/08/maler.webp
-- Original-Favicon: `assets/icon.png`, Quelle https://hausdesmalers.de/wp-content/uploads/2025/09/cropped-icon-scaled-1-180x180.png
+- Aktuelles Logo: `assets/logo.webp`, freigestellte Kundenvorlage vom 4. Dezember 2026.
+- Aktuelles Favicon: `assets/icon.png` sowie `favicon.ico`, aus dem neuen Logo abgeleitet.
 - Die weiteren Bilder in `assets/` stammen von der bestehenden Website.
 - Kontaktformular: absichtlich deaktiviert, keine Übermittlung.
 - WhatsApp-Link verwendet die veröffentlichte Mobilnummer 0163 229 32 45. Ob diese Nummer WhatsApp nutzt, muss bestätigt werden.
