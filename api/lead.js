@@ -5,7 +5,7 @@ module.exports = async function handler(req, res) {
   const b = req.body || {};
   const clean = (v, max) => typeof v === 'string' ? v.trim().slice(0,max) : '';
   const name=clean(b.name,120), email=clean(b.email,200), phone=clean(b.phone,60), message=clean(b.message,4000), project=clean(b.project,2000);
-  if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || (!message && !project) || b.consent !== true || b.website) return res.status(400).json({error:'Bitte prüfen Sie Ihre Angaben.'});
+  if (!name || !phone || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || (!message && !project) || b.consent !== true || b.website) return res.status(400).json({error:'Bitte prüfen Sie Ihre Angaben.'});
   const {SMTP_SERVER,SMTP_USER,SMTP_PASSWORD,SMTP_PORT,LEAD_EMAIL,LEAD_EMAIL_ADDITIONAL}=process.env;
   const recipients=[...new Set([LEAD_EMAIL,LEAD_EMAIL_ADDITIONAL].filter(Boolean).map(value=>value.trim()).filter(Boolean))];
   if (!SMTP_SERVER || !SMTP_USER || !SMTP_PASSWORD || !LEAD_EMAIL) return res.status(503).json({error:'Versand vorübergehend nicht verfügbar.'});
